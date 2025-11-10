@@ -1,4 +1,4 @@
-You can find a full list of the currently supported accessories below. All accessory types have the following fields available:
+You can find a full list of the currently supported accessories [below](#available-accessory-types). All accessory types have the following fields available:
 
 | Field | Required? | Description |
 | ----------- | ---------- | ----------- |
@@ -11,6 +11,7 @@ You can find a full list of the currently supported accessories below. All acces
 | serialNumber | no | The accessory serial number that will display in HomeKit device details |
 | version | no | The accessory software version which will display in HomeKit device details |
 
+## Available Accessory Types
 
 ### Climate
 * [AirPurifier](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/AirPurifier)
