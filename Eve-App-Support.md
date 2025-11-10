@@ -6,14 +6,16 @@ If you use [Eve](https://apps.apple.com/us/app/eve-for-matter-homekit/id91769579
 - On/off history for `Lightbulb`, `Outlet`, and `Switch`
 
 You can also add get topics for watts/amps/volts/kWh for `Lightbulb`, `Outlet`, and `Switch`:
-- `topicGetCurrentConsumption` - Get the current power rate in watts
-- `topicGetElectricCurrent` - Get the electrical current in amps
-- `topicGetTotalConsumption` - Get the total energy use in kWh
-- `topicGetVoltage` - Get the current voltage
+| Topic | Description |
+| ----- | ----------- |
+| topicGetCurrentConsumption | Get the current power rate in watts |
+| topicGetElectricCurrent | Get the electrical current in amps |
+| topicGetTotalConsumption | Get the total energy use in kWh |
+| topicGetVoltage | Get the current voltage |
 
 To enable history, choose the `History Enabled` option in the config UI.
 
-There are a couple of advanced options if configuring via JSON:
+There are a few advanced options when configuring via JSON:
 
 ```json
 {
@@ -28,6 +30,8 @@ There are a couple of advanced options if configuring via JSON:
 }
 ```
 
-- `enabled` — used to enable/disable history
-- `disableRepeatLastData` — See [fakegato-history](https://github.com/simont77/fakegato-history?tab=readme-ov-file#fakegato-history) for info
-- `size` - The maximum number of history entries. Default is 4032 (1 entry every 10 minutes for 28 days)
+| Field | Description |
+| ----- | ----------- |
+| enabled | used to enable/disable history |
+| disableRepeatLastData | See [fakegato-history](https://github.com/simont77/fakegato-history?tab=readme-ov-file#fakegato-history) for info |
+| size | The maximum number of history entries. Default is 4032 (1 entry every 10 minutes for 28 days) |
