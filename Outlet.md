@@ -6,7 +6,7 @@
 | `valueOn` | Yes | Turned on, e.g. "true", or "1", or "On" |
 | `valueOff` | Yes | Turned off, e.g. "false", or "0", or "Off" |
 | `valueOutletInUse` | No | Currently being used, e.g. "true", or "1", or "On" |
-| `topicGetCurrentConsumption` | No | Get the current power rate in watts ([Eve only](#eve-app-support)) |
-| `topicGetElectricCurrent` | No | Get the electrical current in amps ([Eve only](#eve-app-support)) |
-| `topicGetTotalConsumption` | No | Get the total energy use in kWh ([Eve only](#eve-app-support)) |
-| `topicGetVoltage` | No | Get the current voltage ([Eve only](#eve-app-support)) |
+| `topicGetCurrentConsumption` | No | Get the current power rate in watts ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
+| `topicGetElectricCurrent` | No | Get the electrical current in amps ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
+| `topicGetTotalConsumption` | No | Get the total energy use in kWh ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
+| `topicGetVoltage` | No | Get the current voltage ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
