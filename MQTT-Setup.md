@@ -6,11 +6,11 @@ Here are the fields available when setting up your MQTT connection:
 | username | Username used to log authenticate the MQTT connection |
 | password | Password used to log authenticate the MQTT connection |
 | options | See [Options](#options) below |
-| onConnect | See [OnConnect](onconnect) below |
+| onConnect | See [OnConnect](#onconnect) below |
 
 ### Environment Variables
 
-You may instead set the following environment variables for broker, username, and password so you don't need to define it for every accessory.
+You may instead set the following environment variables for broker, username, and password so you don't need to define them for every accessory.
 
 - `EASYMQTT_BROKER` - expects a fully formed url, `protocol://host:port/` where port is optional
 - `EASYMQTT_USERNAME`
@@ -28,7 +28,7 @@ You are able to pass in any arbitrary MQTT options via `mqtt.options` in the con
 
 ### OnConnect
 
-Accessories can be configured to publish any number of arbitratry messages to the MQTT server on connect. This can be useful to invoke accessories to give updates on their current status.
+Accessories can be configured to publish any number of arbitrary messages to the MQTT server on connect. This can be useful to invoke accessories to give updates on their current status.
 
 Each entry should have a topic and a message:
 
