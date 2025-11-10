@@ -11,7 +11,7 @@ Welcome to the homebridge-easy-mqtt wiki!
 * HeaterCooler
 * HumiditySensor
 * LeakSensor
-* Lightbulb
+* [Lightbulb](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Lightbulb)
 * LightSensor
 * LockMechanism
 * MotionSensor
