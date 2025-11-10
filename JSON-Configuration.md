@@ -51,4 +51,4 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
 }
 ```
 
-For Topics & Values, you can visit the individual accessory page to see a table of possible fields. You can find a full list of available accessory types on the [Home](https://github.com/mpatfield/homebridge-easy-mqtt/wiki) page.
+For Topics & Values, you can visit the individual accessory page to see a table of possible fields. You can find a full list of available accessory types on the [Accessories](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories) page.
