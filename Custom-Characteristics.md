@@ -1,6 +1,6 @@
 Eve users can also add custom characteristics to display any arbitrary numeric information.
 
-<img src="https://raw.githubusercontent.com/mpatfield/homebridge-easy-mqtt/refs/heads/latest/img/screenshot_1.png">
+<img width="281" height="262" alt="image" src="https://github.com/user-attachments/assets/3b35682e-0fa9-4dff-a297-1a2960049933" />
 
 Due to the complexity, this was intentionally left out of the plugin config UI, so this can only be configured manually.
 
