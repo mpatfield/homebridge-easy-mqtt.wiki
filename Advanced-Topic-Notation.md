@@ -1,4 +1,4 @@
-# JSONPaths
+## JSONPaths
 
 For some devices, the desired values in the MQTT messages are embedded within a JSON object. For example, here is the MQTT message for my door lock that is received when the door is locked:
 
@@ -63,7 +63,7 @@ then you would use the topic
 
 `zwave/4/security/set$.target.mode.value`
 
-# Value Transformers
+## Value Transformers
 
 There are other situations where the value needs to be adjusted or altered entirely.
 
