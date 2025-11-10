@@ -11,7 +11,27 @@ You can find a full list of the currently supported accessories [below](#availab
 | serialNumber | no | The accessory serial number that will display in HomeKit device details |
 | version | no | The accessory software version which will display in HomeKit device details |
 
+## General Topics
+
+Here is the list of optional *Topics & Values* available to all accessories
+
+| Field | Description |
+| ----- | ----------- |
+| topicGetStatusActive | Whether or not the accessory is connected/reachable |
+| topicGetBatteryLow | Whether or not the accessory has a low battery |
+| topicGetBatteryLevel | Battery percentage as a number |
+| valueStatusActive | Accessory is connected/reachable, e.g. "true", "1", or "Alive" |
+| valueBatteryLow | Accessory has a low battery level |
+
+## Persistance
+
+By default, all accessory values are saved and reloaded when the plugin restarts. However, you may override this behavior by selecting `Reset on Restart` option and accessories will be reset to defaults whenever the plugin or Homebridge restarts.
+
+- `"resetOnRestart": true`
+
 ## Available Accessory Types
+
+Available *Topics & Values* can be found for each accessory by visiting the page links.
 
 ### Climate
 * [AirPurifier](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/AirPurifier)
