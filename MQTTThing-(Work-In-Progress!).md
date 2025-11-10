@@ -1,7 +1,8 @@
 This page is intended to provide some tips and examples for users migrating from MQTTThing:
 
 Table of Contents:
-- Examples
+* [Examples](#examples)
+* > [Z-Wave Lightbulb](#z-wave-lightbulb)
 
 ## Examples
 
