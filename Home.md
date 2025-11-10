@@ -3,3 +3,7 @@
 </p>
 
 <h1 align="center">Welcome to the Homebridge Easy MQTT Wiki!</h1>
+
+<p align="center">Please visit the links on the right for detailed information.</p>
+
+<p align="center">If you are new to this wiki, the <a href="https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories">Accessories</a> page is a good place to start.</p>
