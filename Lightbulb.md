@@ -1,0 +1,17 @@
+- `maximumBrightness` - Set a maximum to use values (i.e. 1, 2, 3) rather than a percentage for brightness
+- `topicGetOn*` - The current state of the outlet, i.e. on/off
+- `topicSetOn*` - For setting the state of the outlet
+- `valueOn*` - Turned on, e.g. "true", or "1", or "On"
+- `valueOff*` - Turned off, e.g. "false", or "0", or "Off"
+- `topicGetBrightness` - The current brightness as a percent
+- `topicSetBrightness` - For setting the brightness
+- `topicGetColorTemperature` - The current color temperature of the lightbulb
+- `topicSetColorTemperature` - For setting the color temperature of the lightbulb
+- `topicGetHue` - The lightbulb's current hue
+- `topicSetHue` - For setting the lightbulb's current hue
+- `topicGetSaturation` - The current saturation setting of the lightbulb
+- `topicSetSaturation` - For setting the saturation setting of the lightbulb
+- `topicGetCurrentConsumption` - Get the current power rate in watts ([Eve only](#eve-app-support))
+- `topicGetElectricCurrent` - Get the electrical current in amps ([Eve only](#eve-app-support))
+- `topicGetTotalConsumption` - Get the total energy use in kWh ([Eve only](#eve-app-support))
+- `topicGetVoltage` - Get the current voltage ([Eve only](#eve-app-support))
