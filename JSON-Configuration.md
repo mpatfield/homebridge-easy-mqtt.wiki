@@ -1,5 +1,3 @@
-## Configuration
-
 Using the Homebridge Config UI is the easiest way to set up this plugin. However, if you wish to do things manually then you will need to add the following to your Homebridge `config.json`:
 
 ```json
