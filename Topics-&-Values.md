@@ -15,20 +15,20 @@ Each accessory type has a unique set of Topics & Values, some of which are requi
 * [CarbonMonoxideSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/CarbonMonoxideSensor)
 * [ContactSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/ContactSensor)
 * [HumiditySensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/HumiditySensor)
+* [LeakSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/LeakSensor)
+* [LightSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/LightSensor)
+* [MotionSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/MotionSensor)
+* [OccupancySensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/OccupancySensor)
+* [SmokeSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/SmokeSensor)
+* [TemperatureSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/TemperatureSensor)
 
 
 * AirPurifier
 * Doorbell
 * Fanv2
 * HeaterCooler
-* LeakSensor
-* LightSensor
 * LockMechanism
-* MotionSensor
-* OccupancySensor
 * SecuritySystem
-* SmokeSensor
 * StatelessProgrammableSwitch
-* TemperatureSensor
 * Thermostat
 * Valve
