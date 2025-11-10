@@ -1,1 +1,0 @@
-Will shortly add some examples to this page for users migrating from MQTTThing
