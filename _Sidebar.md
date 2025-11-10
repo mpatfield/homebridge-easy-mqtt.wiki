@@ -3,3 +3,5 @@
 ### [Accessories](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories)
 ### [Eve App Support](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)
 ### [Advanced Topic Notation](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation)
+> ### [JSONPath](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation#jsonpath)
+> ### [Value Transformer](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation#value-transformer)
