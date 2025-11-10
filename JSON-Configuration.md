@@ -44,9 +44,11 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
       ],
       "resetOnRestart": false,
       "disableLogging": false,
-      … // See Topics & Values below for additional attributes for each accessory type
+      … // Topics & Values (see below)
   ],
   "verbose": false,
   "platform": "HomebridgeEasyMQTT"
 }
 ```
+
+For Topics & Values, you can visit the individual accessory page to see a table of possible fields. You can find a full list of available accessory types on the [Home](https://github.com/mpatfield/homebridge-easy-mqtt/wiki) page.
