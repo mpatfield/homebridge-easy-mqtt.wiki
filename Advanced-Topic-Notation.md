@@ -63,7 +63,7 @@ then you would use the topic
 
 `zwave/4/security/set$.target.mode.value`
 
-## Value Transformers
+## Value Transformer
 
 There are other situations where the value needs to be adjusted or altered entirely.
 
