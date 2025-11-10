@@ -1,4 +1,4 @@
-## JSONPaths
+## JSONPath
 
 For some devices, the desired values in the MQTT messages are embedded within a JSON object. For example, here is the MQTT message for my door lock that is received when the door is locked:
 
