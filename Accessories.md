@@ -1,4 +1,6 @@
-You can find a full list of the currently supported accessories [below](#available-accessory-types). All accessory types have the following fields available:
+## Accessory Info
+
+All accessory types have the following fields available.
 
 | Field | Required? | Description |
 | ----------- | ---------- | ----------- |
@@ -11,9 +13,13 @@ You can find a full list of the currently supported accessories [below](#availab
 | serialNumber | no | The accessory serial number that will display in HomeKit device details |
 | version | no | The accessory software version which will display in HomeKit device details |
 
-## General Topics
+## Topics & Values
 
-Here is the list of optional *Topics & Values* available to all accessories
+You will need to make sure to populate the appropriate topics based on the accessory type linked [below](#available-accessory-types). See [Advanced Topic Notation](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation) for details on JSONPath and Value Transformer.
+
+You will also need to populate the appropriate values based on the type. Note that while they are defined as strings, they will be auto-converted to the appropriate primitives (e.g. boolean or number) where appropriate. These values are used for both determining the current state and, if applicable, publishing the new state to MQTT.
+
+Here is the list of the optional *Topics & Values* available to all accessories:
 
 | Field | Description |
 | ----- | ----------- |
