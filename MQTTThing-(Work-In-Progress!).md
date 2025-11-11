@@ -4,6 +4,7 @@ Table of Contents:
 * [Notable Differences](#notable-differences)
 * [Examples](#examples)
 * > [Shelly Lightbulb](#shelly-lightbulb)
+* > [Shelly Switch](#shelly-switch)
 * > [Z-Wave Lightbulb](#z-wave-lightbulb)
 
 ## Notable Differences
@@ -15,13 +16,14 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
 ## Examples
 
 ### Shelly Lightbulb
+
 <table>
   <tr>
     <th>MQTTThing</th>
     <th>Easy MQTT</th>
   </tr>
   <tr>
-  <td>
+    <td>
 <pre>
 {
     "type": "lightbulb-OnOff",
@@ -35,7 +37,7 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
         },
         "setOn": {
             "topic": "Shelly-Garage-Lights/rpc",
-            "apply": "return JSON.stringify({id: 123, src: 'user_1', method: 'Switch.Set', params: {id: 0, on: message}});"
+            "apply": "return JSON.stringify({id: ...});"
         }
     },
     "accessory": "mqttthing"
@@ -46,9 +48,9 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
 <pre>
 {
     "info": {
-        "name": "Garage Lamp2",
+        "name": "Garage Lights",
         "type": "Lightbulb",
-        "id": "<RANDOM UUID>"
+        "id": "c1a14b2b-6153-44e5-bc6d-a68e87c28052"
     },
     "mqtt": {
         "broker": "mqtt://10.10.10.1"
@@ -57,6 +59,95 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
     "topicSetOn": "Shelly-Garage-Lights/command/switch:0",
     "valueOn": "on",
     "valueOff": "off"
+}
+</pre>
+    </td>
+  </tr>
+</table>
+
+### Shelly Switch
+
+<table>
+  <tr>
+    <th>MQTTThing</th>
+    <th>Easy MQTT</th>
+  </tr>
+  <tr>
+    <td>
+<pre>
+{
+  "accessory":"mqttthing",
+  "type":"switch",
+  "name":"3DSystem",
+  "url":"http://xxx.xxx.xxx.xxx:1883",
+  "username":"***redacted***",
+  "password":"***redacted***",
+  "mqttOptions":{
+    "keepalive":0,
+    "clean":false,
+    "qos":1
+  },
+  "mqttPubOptions":{
+    "qos":1,
+    "retain":true,
+    "clean":false
+  },
+  "topics":{
+    "getOnline":"shellies/3dDrucker/online",
+    "getOn":{
+      "topic":"shellies/3dDrucker/events/rpc",
+      "apply":"return JSON.parse(message).params[\"switch:0\"].output;"
+    },
+    "setOn":{
+      "topic":"shellies/3dDrucker/rpc",
+      "apply":"return JSON.stringify({method: 'Switch.Set'...});"
+    },
+    "getWatts":{
+      "topic":"shellies/3dDrucker/status/switch:0",
+      "apply":"return JSON.parse(message).apower;"
+    },
+    "getTotalConsumption":{
+      "topic":"shellies/3dDrucker/status/switch:0",
+      "apply":"return (JSON.parse(message).aenergy.total / 1000);"
+    }
+  },
+  "history":"true",
+  "onlineValue":"true",
+  "manufacturer":"Shelly",
+  "model":"Shelly PLUS 1PM",
+  "serialNumber":"4855199BBBC8"
+}
+</pre>
+    </td>
+    <td>
+<pre>
+{
+  "name":"Easy MQTT",
+  "accessories":[
+    {
+      "info":{
+        "id":"15d35127-72aa-4f7d-a22a-997429c0c18d",
+        "name":"3DSystem",
+        "type":"Switch"
+      },
+      "mqtt":{
+        "broker":"mqtt://192.168.xxx.xxx:1883",
+        "username":"***redacted***",
+        "password":"***redacted***",
+        "options":"{ \"keepalive\": 0, \"clean\": false, \"qos\": 1 }"
+      },
+      "topicGetOn":"shellies/3dDrucker/events/rpc$.output",
+      "topicSetOn":"shellies/3dDrucker/command/switch:0",
+      "topicGetStatusActive":"shellies/3dDrucker/online",
+      "topicGetCurrentConsumption":"shellies/3dDrucker/status/switch:0$.apower",
+      "topicGetElectricCurrent":"shellies/3dDrucker/status/switch:0$.aenergy.total",
+      "valueOn":"true",
+      "valueOff":"false",
+      "valueStatusActive":"true",
+      "disableLogging":false
+    }
+  ],
+  "platform":"HomebridgeEasyMQTT"
 }
 </pre>
     </td>
@@ -81,17 +172,17 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
     "password": "***redacted***",
     "topics": {
         "getOn": {
-            "topic": "zwave/main/kitchen_sink_dimmer/38/0/currentValue$.value"
+            "topic": "zwave/dimmer/38/0/currentValue$.value"
         },
         "setOn": {
-            "topic": "zwave/main/kitchen_sink_dimmer/38/0/targetValue/set",
+            "topic": "zwave/dimmer/38/0/targetValue/set",
             "apply": "return Math.round( JSON.parse(message));"
         },
         "getBrightness": {
-            "topic": "zwave/main/kitchen_sink_dimmer/38/0/currentValue$.value"
+            "topic": "zwave/dimmer/38/0/currentValue$.value"
         },
         "setBrightness": {
-            "topic": "zwave/main/kitchen_sink_dimmer/38/0/targetValue/set",
+            "topic": "zwave/dimmer/38/0/targetValue/set",
             "apply": "return Math.round( JSON.parse(message));"
         }
     },
@@ -119,12 +210,12 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
     "history": {
         "enabled": false
     },
-    "topicGetOn": "zwave/main/kitchen_sink_dimmer/38/0/currentValue$.value|(value > 0)",
-    "topicSetOn": "zwave/main/kitchen_sink_dimmer/38/0/targetValue/set",
+    "topicGetOn": "zwave/dimmer/38/0/currentValue$.value|(value > 0)",
+    "topicSetOn": "zwave/dimmer/38/0/targetValue/set",
     "valueOn": "true",
     "valueOff": "false",
-    "topicGetBrightness": "zwave/main/kitchen_sink_dimmer/38/0/currentValue$.value",
-    "topicSetBrightness": "zwave/main/kitchen_sink_dimmer/38/0/targetValue/set",
+    "topicGetBrightness": "zwave/dimmer/38/0/currentValue$.value",
+    "topicSetBrightness": "zwave/dimmer/38/0/targetValue/set",
     "disableLogging": false
 }
 </pre>
