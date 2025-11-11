@@ -1,4 +1,4 @@
-This page is intended to provide some tips and examples for users migrating from MQTTThing:
+This page is intended to provide some tips and examples for users migrating from MQTTThing. It is a work in progress, so please if you have an example of old/new config you'd be willing to share, please [post a message on Discord](https://discord.com/channels/432663330281226270/1412178951295467542) or [open a ticket](https://github.com/mpatfield/homebridge-easy-mqtt/issues/new/choose).
 
 Table of Contents:
 * [Notable Differences](#notable-differences)
