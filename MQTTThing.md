@@ -3,10 +3,11 @@ This page is intended to provide some tips and examples for users migrating from
 Table of Contents:
 * [Notable Differences](#notable-differences)
 * [Examples](#examples)
-* > [Aquara Double-Rocker Switch](#aquara-double-rocker-switch)
-* > [Shelly Lightbulb](#shelly-lightbulb)
-* > [Shelly Switch](#shelly-switch)
-* > [Z-Wave Lightbulb](#z-wave-lightbulb)
+  * [Aquara Double-Rocker Switch](#aquara-double-rocker-switch)
+  * [Koolnova Thermostat](#koolnova-thermostat)
+  * [Shelly Lightbulb](#shelly-lightbulb)
+  * [Shelly Switch](#shelly-switch)
+  * [Z-Wave Lightbulb](#z-wave-lightbulb)
 
 ## Notable Differences
 
@@ -119,6 +120,76 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
         }
     ],
     "platform": "HomebridgeEasyMQTT"
+}
+</pre>
+    </td>
+  </tr>
+</table>
+
+### Koolnova Thermostat
+
+<table>
+  <tr>
+    <th>MQTTThing</th>
+    <th>Easy MQTT</th>
+  </tr>
+  <tr>
+    <td>
+<pre>
+{
+    "type": "thermostat",
+    "name": "Bedroom AC",
+    "username": "[REDACTED]",
+    "password": "[REDACTED]",
+    "logMqtt": true,
+    "topics": {
+        "getCurrentHeatingCoolingState": "koolnova2mqtt/home/zone1/hvacMode",
+        "getCurrentTemperature": "koolnova2mqtt/home/zone1/currentTemp",
+        "getTargetHeatingCoolingState": "koolnova2mqtt/home/zone1/hvacMode",
+        "setTargetHeatingCoolingState": "koolnova2mqtt/home/zone1/hvacMode/set",
+        "getTargetTemperature": "koolnova2mqtt/home/zone1/targetTemp",
+        "setTargetTemperature": "koolnova2mqtt/home/zone1/targetTemp/set"
+    },
+    "heatingCoolingStateValues": [
+        "off",
+        "heat",
+        "cool",
+        "auto"
+    ],
+    "minTemperature": 15,
+    "maxTemperature": 25,
+    "manufacturer": "Koolnova",
+    "model": "Smart",
+    "accessory": "mqttthing"
+}
+</pre>
+    </td>
+    <td>
+<pre>
+{
+  "info":{
+    "name":"Bedroom AC",
+    "type":"Thermostat",
+    "id":"<RANDOM UUID>",
+    "manufacturer":"Koolnova",
+    "model":"Smart"
+  },
+  "mqtt":{
+    "broker":"mqtt://<HOST>:<PORT>",
+    "username":"<USERNAME>",
+    "password":"<PASSWORD>"
+  },
+  "temperatureUnits":"<C or F>",
+  "topicGetCurrentTemperature":"koolnova2mqtt/home/zone1/currentTemp",
+  "topicGetCurrentHeatingCoolingState":"koolnova2mqtt/home/zone1/hvacMode",
+  "topicGetTargetHeatingCoolingState":"koolnova2mqtt/home/zone1/hvacMode",
+  "topicSetTargetHeatingCoolingState":"koolnova2mqtt/home/zone1/hvacMode/set",
+  "topicGetTargetTemperature":"koolnova2mqtt/home/zone1/targetTemp",
+  "topicSetTargetTemperature":"koolnova2mqtt/home/zone1/targetTemp/set",
+  "valueModeAuto":"auto",
+  "valueModeCool":"cool",
+  "valueModeHeat":"heat",
+  "valueModeOff":"off"
 }
 </pre>
     </td>
