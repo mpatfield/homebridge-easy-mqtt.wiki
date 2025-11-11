@@ -3,6 +3,7 @@ This page is intended to provide some tips and examples for users migrating from
 Table of Contents:
 * [Notable Differences](#notable-differences)
 * [Examples](#examples)
+* > [Aquara Double-Rocker Switch](#aquara-double-rocker-switch)
 * > [Shelly Lightbulb](#shelly-lightbulb)
 * > [Shelly Switch](#shelly-switch)
 * > [Z-Wave Lightbulb](#z-wave-lightbulb)
@@ -14,6 +15,115 @@ Table of Contents:
 In MQTTThing, making adjustments to incoming or outgoing messages is done via `apply`. In Easy MQTT, these same adjustments are made using [Value Transformers](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation#value-transformer) defined as part of the topic.
 
 ## Examples
+
+### Aquara Double Rocker Switch
+
+<table>
+  <tr>
+    <th>MQTTThing</th>
+    <th>Easy MQTT</th>
+  </tr>
+  <tr>
+    <td>
+<pre>
+{
+  "accessory":"mqttthing",
+  "type":"custom",
+  "name":"Living Room Lights",
+  "manufacturer":"Aqara",
+  "model":"E1",
+  "serialNumber":"QBKG41LM",
+  "firmwareRevision":"07.29.24",
+  "url":"mqtt://IP:PORT",
+  "username":"***redacted***",
+  "password":"***redacted***",
+  "services":[
+    {
+      "type":"lightbulb",
+      "name":"Left",
+      "topics":{
+        "getOn":{
+          "topic":"zigbee2mqtt/Living Room Switch",
+          "apply":"return JSON.parse(message).state_left === 'ON';"
+        },
+        "setOn":{
+          "topic":"zigbee2mqtt/Living Room Switch/set",
+          "apply":"return `{ state_left: ${message?'ON':'OFF'} }`;"
+        }
+      }
+    },
+    {
+      "type":"lightbulb",
+      "name":"Right",
+      "topics":{
+        "getOn":{
+          "topic":"zigbee2mqtt/Living Room Switch",
+          "apply":"return JSON.parse(message).state_right === 'ON';"
+        },
+        "setOn":{
+          "topic":"zigbee2mqtt/Living Room Switch/set",
+          "apply":"return `{ state_right: ${message?'ON':'OFF'} }`;"
+        }
+      }
+    }
+  ]
+}
+</pre>
+    </td>
+    <td>
+<pre>
+{
+    "name": "Easy MQTT",
+    "accessories": [
+        {
+            "info": {
+                "id": "<RANDOM-UUID>",
+                "name": "Left",
+                "type": "Lightbulb",
+                "group": "Living Room Lights",
+                "manufacturer": "Aqara",
+                "model": "E1",
+                "serialNumber": "QBKG41LM",
+                "version": "07.29.24"
+            },
+            "mqtt": {
+                "broker": "mqtt://<IP>:<PORT>",
+                "username": "<USERNAME>",
+                "password": "<PASSWORD>"
+            },
+            "topicGetOn": "zigbee2mqtt/Living Room Switch$.state_left",
+            "topicSetOn": "zigbee2mqtt/Living Room Switch/set$.state_left",
+            "valueOn": "ON",
+            "valueOff": "OFF"
+        },
+        {
+            "info": {
+                "id": "<RANDOM-UUID>",
+                "name": "Right",
+                "type": "Lightbulb",
+                "group": "Living Room Lights",
+                "manufacturer": "Aqara",
+                "model": "E1",
+                "serialNumber": "QBKG41LM",
+                "version": "07.29.24"
+            },
+            "mqtt": {
+                "broker": "mqtt://<IP>:<PORT>",
+                "username": "<USERNAME>",
+                "password": "<PASSWORD>"
+            },
+            "topicGetOn": "zigbee2mqtt/Living Room Switch$.state_right",
+            "topicSetOn": "zigbee2mqtt/Living Room Switch/set$.state_right",
+            "valueOn": "ON",
+            "valueOff": "OFF"
+        }
+    ],
+    "platform": "HomebridgeEasyMQTT"
+}
+</pre>
+    </td>
+  </tr>
+</table>
 
 ### Shelly Lightbulb
 
