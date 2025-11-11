@@ -1,8 +1,11 @@
 This page is intended to provide some tips and examples for users migrating from MQTTThing:
 
 Table of Contents:
+* Notable Differences(#notable-differences)
 * [Examples](#examples)
 * > [Z-Wave Lightbulb](#z-wave-lightbulb)
+
+## Notable Differences
 
 ## Examples
 
@@ -18,10 +21,10 @@ Table of Contents:
 <pre>
 {
     "type": "lightbulb",
-    "name": "kitchen-dimmer",
+    "name": "Kitchen Dimmer",
     "url": "mqtt://mqtt.home:1883",
     "username": "mqttuser",
-    "password": "<mqttpassword>",
+    "password": "***redacted***",
     "topics": {
         "getOn": {
             "topic": "zwave/main/kitchen_sink_dimmer/38/0/currentValue$.value"
@@ -51,13 +54,13 @@ Table of Contents:
 {
     "info": {
         "id": "d4f8a6b2-2e3c-4d5f-9a0b-1c2d3e4f5a6b",
-        "name": "Kitchen Sink Dimmer",
+        "name": "Kitchen Dimmer",
         "type": "Lightbulb"
     },
     "mqtt": {
         "broker": "mqtt://mqtt.home:1883",
         "username": "mqttuser",
-        "password": "<mqttpassword>"
+        "password": "***redacted***"
     },
     "history": {
         "enabled": false
