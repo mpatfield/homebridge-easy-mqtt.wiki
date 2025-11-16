@@ -4,6 +4,7 @@
 | `valueSinglePress` | No | Single press event |
 | `valueDoublePress` | No | Double press event |
 | `valueLongPress` | No | Long press event |
+| `labelType` | No | For changing the [`ServiceLabelNamespace`](https://nrchkb.github.io/wiki/characteristic/service-label-namespace/#title). Either `ARABIC_NUMERALS` (default) or `DOTS` |
 
 Values may be comma-separated lists to create a multiple-button accessory. Press events will be grouped based on their index.
 
