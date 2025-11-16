@@ -21,6 +21,7 @@ For example, if you set the following values:
 
 Then the accessory will contain three buttons with the following trigger values:
 
+```
 Button 1:
 - single = 1
 - double = "a"
@@ -32,3 +33,4 @@ Button 2:
 
 Button 3:
 - single = 3
+```
