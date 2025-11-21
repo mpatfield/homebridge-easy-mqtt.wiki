@@ -1,5 +1,5 @@
 <p align="center">
-<img width="329" height="137" alt="banner" src="https://github.com/user-attachments/assets/22fc51db-7058-46c5-85b4-67d7c674aa18" />
+<img width="329" height="137" alt="banner" src="https://raw.githubusercontent.com/mpatfield/homebridge-easy-mqtt/refs/heads/latest/img/banner.png" />
 </p>
 
 <h2 align="center">Welcome to the<br>Homebridge Easy MQTT Wiki!</h2>
