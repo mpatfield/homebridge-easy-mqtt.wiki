@@ -1,5 +1,6 @@
 | Field | Required | Description |
 |-------|----------|-------------|
+| `autoReset` | No | [Automatically](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Auto%E2%80%90Reset) turn off the switch after a specified time |
 | `topicGetOn` | Yes | The current state of the switch, i.e. on/off |
 | `topicSetOn` | Yes | For setting the state of the switch |
 | `topicGetCurrentConsumption` | No | Get the current power rate in watts ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
