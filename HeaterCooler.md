@@ -1,5 +1,6 @@
 | Field | Required | Description |
 |-------|----------|-------------|
+| `autoReset` | No | [Automatically](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Auto%E2%80%90Reset) turn off the accessory after a delay |
 | `maximumRotationSpeed` | No | Set a maximum to use values rather than a percentage for rotation speed |
 | `temperatureUnits` | No | Temperature units of incoming values (`C` or `F`) |
 | `topicGetActive` | Yes | Get whether or not the accessory is currently active |
