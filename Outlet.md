@@ -1,5 +1,6 @@
 | Field | Required | Description |
 |-------|----------|-------------|
+| `autoReset` | No | [Automatically](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Auto%E2%80%90Reset) turn off the outlet after a specified time |
 | `topicGetOn` | Yes | The current state of the outlet, i.e. on/off |
 | `topicSetOn` | Yes | For setting the state of the outlet |
 | `topicGetOutletInUse` | No | Whether or not the outlet is in use |
