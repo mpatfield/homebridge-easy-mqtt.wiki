@@ -5,7 +5,19 @@ Certain accessories can be configured to automatically turn off.
 Note that the timer will be reset every time the accessory receives an "on" MQTT message.
 
 Here is the list of currently supported accessories:
+- [AirPurifier](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/AirPurifier)
+- [CarbonDioxideSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/CarbonDioxideSensor)
+- [CarbonMonoxideSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/CarbonMonoxideSensor)
+- [ContactSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/ContactSensor)
+- [Fan (v2)](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Fanv2)
+- [HeaterCooler](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/HeaterCooler)
+- [LeakSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/LeakSensor)
 - [Lightbulb](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Lightbulb)
+- [MotionSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/MotionSensor)
+- [OccupancySensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/OccupancySensor)
+- [Outlet](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Outlet)
+- [SmokeSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/SmokeSensor)
+- [Switch](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Switch)
 
 To configure via JSON, add the following to your accessory config:
 
