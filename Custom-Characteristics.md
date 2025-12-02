@@ -1,4 +1,4 @@
-Eve users can also add custom characteristics to display any arbitrary numeric information.
+[Eve app](https://apps.apple.com/us/app/eve-for-matter-homekit/id917695792) users can also add custom characteristics to display any arbitrary numeric information.
 
 <img width="281" height="262" alt="image" src="https://github.com/user-attachments/assets/3b35682e-0fa9-4dff-a297-1a2960049933" />
 
