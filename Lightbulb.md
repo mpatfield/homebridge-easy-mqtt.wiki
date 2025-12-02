@@ -1,6 +1,7 @@
 | Field | Required | Description |
 |--------|-----------|-------------|
 | `maximumBrightness` | No | Set a maximum to use values (i.e. 1, 2, 3) rather than a percentage for brightness |
+| `autoReset` | No | Automatically turn off the lightbulb after a specified time |
 | `topicGetOn` | Yes | The current state of the outlet, i.e. on/off |
 | `topicSetOn` | Yes | For setting the state of the outlet |
 | `valueOn` | Yes | Turned on, e.g. "true", or "1", or "On" |
