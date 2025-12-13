@@ -81,20 +81,28 @@ You can also do the same thing on the publish side to transfer it back to ppm. I
 
 `airquality/no2|value / 1883`
 
-If you need to save values for later use, you may use the special `storage` object which allows you to retain any arbitrary primitive value using "dot" notation, i.e. `storage.foo='bar'`
+There are two additional special keywords you may use within transformers.
 
-For example, here is a use case where a garage door needs to (sometimes) save the door position value:
+### `properties`
 
-`stat/garagedoor/current|if(value=='C' || value=='O') storage.doorPosition=value; return value;`
+The `properties` object allows you to access the stored properties for the current accessory using "dot" notation.
 
-Then, the door position can be retrieved later with the following:
+Let's say, for example, that you wanted to transform the current mode (`topicGetCurrentHeatingCoolingState`) for a Heater/Cooler based on the current temperature. You can get the current temperature with `properties.CurrentTemperature`:
 
-`cmnd/garagerelay/POWER|return (storage.doorPosition===value)?undefined : 'ON'`
+`heatercooler/mode|properties.CurrentTemperature > 72 ? 'COOL' : 'OFF'`
 
-Note that `storage` is shared across all topics for a particular MQTT instance, so take care to use unique keys.
+This says that if the current temperature is greater than 72, then the mode should be 'COOL'; otherwise, it should be 'OFF'.
+
+It is also possible to `set` these properties, but altering properties can lead to unintended behavior.
+
+Instead, you can get and set using arbitrary property names, i.e., `properties.hello='world'`.
+
+### `storage`
+
+The `storage` object allows you to share data between accessories that are using the same MQTT broker. As with `properties`, you can use "dot" notation to get or set primitive values with arbitrary property names, i.e., `storage.foo='bar'`
 
 ### Both JSONPath + Transformer
 
-You can also combine JSONPath and Transformer notation into a single entity
+You may combine both JSONPath and Transformer notation into a single entity
 
 `airquality$.no2|value * 1883`
