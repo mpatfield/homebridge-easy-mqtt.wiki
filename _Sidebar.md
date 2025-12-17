@@ -1,5 +1,5 @@
 ### [Home](https://github.com/mpatfield/homebridge-easy-mqtt/wiki)
-### [Migrating from MQTTThing?](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Migrating-from-MQTTThing) 
+### [Migrating from MQTTThing](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Migrating-from-MQTTThing) 
 ### [JSON Configuration](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/JSON-Configuration)
 ### [Accessories](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories)
 ### [MQTT Setup](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/MQTT-Setup)
