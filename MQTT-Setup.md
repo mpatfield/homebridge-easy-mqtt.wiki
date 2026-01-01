@@ -3,10 +3,11 @@ Here are the fields available when setting up your MQTT connection:
 | Field | Description |
 | ----- | ----------- |
 | broker | The URL and port to use for communicating with your MQTT device, defaults to `mqtt://127.0.0.1:1883/` |
-| username | Username used to log authenticate the MQTT connection |
-| password | Password used to log authenticate the MQTT connection |
+| username | Username used to authenticate the MQTT connection |
+| password | Password used to authenticate the MQTT connection |
 | options | See [Options](#options) below |
 | onConnect | See [OnConnect](#onconnect) below |
+| minPublishIntervalMs | When defined, multiple messages published to the same topic will be separated by at least this number of milliseconds |
 
 ### Environment Variables
 
