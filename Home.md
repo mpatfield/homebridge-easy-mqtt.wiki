@@ -8,3 +8,12 @@
 
 <p align="center">Otherwise, <a href="https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories">Accessories</a> and <a href="https://github.com/mpatfield/homebridge-easy-mqtt/wiki/MQTT-Setup">MQTT Setup</a> pages are a good place to start.</p>
 
+<h2 align="center"></h2>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Migrating-from-MQTTThing>Migrating from MQTTThing</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/JSON-Configuration>JSON Configuration</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories>Accessories</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/MQTT-Setup>MQTT Setup</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support>Eve App Support</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation>Advanced Topic Notation</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Custom-Characteristics>Custom Characteristics</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Logging-Debugging>Logging/Debugging</a></h3>
