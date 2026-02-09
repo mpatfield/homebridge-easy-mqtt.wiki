@@ -18,3 +18,16 @@
 | `topicGetElectricCurrent` | No | Get the electrical current in amps ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
 | `topicGetTotalConsumption` | No | Get the total energy use in kWh ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
 | `topicGetVoltage` | No | Get the current voltage ([Eve only](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)) |
+
+WIP
+colorType?: ColorType,   HSB, RGB, RGBW, RGBWW
+coldWhite?: string,
+warmWhite?: string,
+switchWhites?: boolean,
+noWhiteMix?: boolean,
+rgbHexPrefix?: string,
+rgbThresholds?: string,
+topicGetRGB?: string,
+topicSetRGB?: string,
+topicGetWhite?: string,
+topicSetWhite?: string,
