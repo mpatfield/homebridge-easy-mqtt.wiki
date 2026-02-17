@@ -1,6 +1,5 @@
 | Field | Required | Description |
 |-------|----------|-------------|
-| `autoReset` | No | [Automatically](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Auto%E2%80%90Reset) close the door after a delay |
 | `topicGetCurrentDoorState` | Yes | Current state of the garage door (open/opening/closed/closing/stopped) |
 | `topicGetTargetDoorState` | Yes | Target state of the garage door (open/closed) |
 | `topicSetTargetDoorState` | Yes | Set the target door state (open/closed) |
