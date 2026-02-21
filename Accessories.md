@@ -52,6 +52,7 @@ Available *Topics & Values* can be found for each accessory by visiting the page
 
 ### Open/Close
 * [GarageDoorOpener](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/GarageDoorOpener)
+* [Window](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Window)
 * [WindowCovering](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/WindowCovering)
 
 ### Security
