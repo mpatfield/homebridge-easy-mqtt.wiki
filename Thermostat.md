@@ -3,6 +3,7 @@
 | `temperatureUnits` | No | The temperature units of the incoming value supplied by the thermostat, `C` for Celsius (default) `F` for Fahrenheit |
 | `minimumTemperature` | No | The lowest temperature that can be set in the `temperatureUnits` above |
 | `maximumTemperature` | No | The highest temperature that can be set in the `temperatureUnits` above |
+| `minimumStep` | No | The minimum allowed step size for changes to temperature |
 | `topicGetCurrentTemperature` | Yes | Get the current temperature |
 | `topicGetCurrentHeatingCoolingState` | Yes | Get the current mode (i.e. cooling, heating, off) |
 | `topicGetTargetHeatingCoolingState` | Yes | Get the target mode (i.e. auto, cooling, heating, off) |
