@@ -23,10 +23,12 @@ Here is the list of the optional *Topics & Values* available to all accessories:
 
 | Field | Description |
 | ----- | ----------- |
-| topicGetStatusActive | Whether or not the accessory is connected/reachable |
+| topicGetAvailable | Whether or not the accessory is available/reachable |
+| topicGetStatusActive | Whether or not the accessory is active/inactive |
 | topicGetBatteryLow | Whether or not the accessory has a low battery |
 | topicGetBatteryLevel | Battery percentage as a number |
-| valueStatusActive | Accessory is connected/reachable, e.g. "true", "1", or "Alive" |
+| valueAvailable | Accessory is available/reachable, e.g. "true", "1", or "Alive" |
+| valueStatusActive | Accessory is active, e.g. "true", "1", or "Active" |
 | valueBatteryLow | Accessory has a low battery level |
 
 ## Persistance
