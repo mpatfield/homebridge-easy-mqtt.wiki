@@ -1,6 +1,9 @@
 | Field | Required | Description |
 |-------|----------|-------------|
 | `valveType` | No | One of `GENERIC_VALVE` (default), `IRRIGATION`, `SHOWER_HEAD`, `WATER_FAUCET` |
+| `minimumDuration` | No | Minimum number of minutes in the 'Default Run Time' setting |
+| `maximumDuration` | No | Maximum number of minutes in the 'Default Run Time' setting |
+| `simulateDuration` | No | If true, uses an internal timer to calculate `RemainingDuration` |
 | `topicGetValveActive` | Yes | Get whether or not the valve is active |
 | `topicSetValveActive` | Yes | Set whether or not the valve is active |
 | `topicGetValveInUse` | Yes | Get whether or not the valve is in use |
