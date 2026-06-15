@@ -1,5 +1,8 @@
 ## JSONPath
 
+> [!NOTE]
+> Easy MQTT has a simplified implementation of JSONPath and only supports `$` and `.` — please leave a comment [here](https://github.com/mpatfield/homebridge-easy-mqtt/issues/262) if you need more advanced options
+
 For some devices, the desired values in the MQTT messages are embedded within a JSON object. For example, here is the MQTT message for my door lock that is received when the door is locked:
 
 ```json
