@@ -3,6 +3,7 @@
 ### [JSON Configuration](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/JSON-Configuration)
 ### [Accessories](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories)
 ### [MQTT Setup](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/MQTT-Setup)
+### [Matter Support](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Matter-Support)
 ### [Eve App Support](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support)
 ### [Advanced Topic Notation](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation)
 ### [Custom Characteristics](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Custom-Characteristics)
