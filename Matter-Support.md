@@ -15,25 +15,16 @@ Here is the list of accessory types that currently support Matter:
 
 I can add other accessory types as needed, but it's labor-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-easy-mqtt/issues/237).
 
-### Supported Features
-
-The following features *should* all work with Matter accessories, but not everything has been completely tested:
-- 
-
 ### Unsupported Features
 
 The following features are currently not supported, but could theoretically be added if there is a strong use case:
-- [Group](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Accessories)
-        - No lightbulb colorTypes
-        - No history
-        - No power info: consumption / current / voltage / battery level
-        - No availability
-        - Outlet inUse
+- Groups
+- Lightbulb Colors
+- Battery Level
 
+These features likely require additions to Homebridge — I can look into them if requested:
+- Outlet InUse
+- Availability
+- Consumption / Current / Voltage
 
-WIP
-
-Not supported:
-* topicGetElectricCurrent, topicGetVoltage, topicGetCurrentConsumption, topicGetTotalConsumption
-* topicGetStatusActive
-* Battery level
+Additionally, History is not possible given that the [Eve app](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support) uses the HomeKit protocol
