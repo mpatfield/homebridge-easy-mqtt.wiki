@@ -13,7 +13,7 @@ Here is the list of accessory types that currently support Matter:
 - `Outlet`
 - `Switch`
 
-I can add other accessory types as needed, but it's labor-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-easy-mqtt/issues/237).
+I can add other accessory types as needed, but it's labor-intensive. Please consider whether the currently supported accessory types can support your use case. If not, leave a comment on [this ticket](https://github.com/mpatfield/homebridge-easy-mqtt/issues/237).
 
 ### Unsupported Features
 
