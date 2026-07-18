@@ -21,10 +21,10 @@ The following features are currently not supported, but could theoretically be a
 - Groups
 - Lightbulb Colors
 - Battery Level
+- Power/Energy Usage
 
 These features likely require additions to Homebridge — I can look into them if requested:
 - Outlet InUse
 - Availability
-- Consumption / Current / Voltage
 
 Additionally, History is not possible given that the [Eve app](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Eve-App-Support) uses the HomeKit protocol
