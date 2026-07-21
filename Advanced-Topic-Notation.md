@@ -66,6 +66,9 @@ then you would use the topic
 
 `zwave/4/security/set$.target.mode.value`
 
+## Topic Transformer
+WIP
+
 ## Value Transformer
 
 There are other situations where the value needs to be adjusted or altered entirely.
@@ -83,6 +86,8 @@ Note that `value` is a reserved keyword here to indicate the incoming value you'
 You can also do the same thing on the publish side to transfer it back to ppm. In this case, you would need to divide by 1883.
 
 `airquality/no2|value / 1883`
+
+## Transformer Keywords
 
 There are two additional special keywords you may use within transformers.
 
