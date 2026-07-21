@@ -67,7 +67,21 @@ then you would use the topic
 `zwave/4/security/set$.target.mode.value`
 
 ## Topic Transformer
-WIP
+There are other situations where the topic needs to be adjusted or altered entirely before publishing.
+
+For example, you may have a switch that expects different topics for "on" (`myswitch/on`) and "off" (`myswitch/off`)
+
+You can use variable substitution notation (`${}`) within the topic to transform it based on the value.
+
+`myswitch/${value === 1 ? 'on' : 'off'}`
+
+Note that `value` is a reserved keyword here, which may be used to determine how to modify the topic.
+
+You will likely also need to combine this with `Value Transformer` (see below) to send the appropriate message.
+
+`myswitch/${value === 1 ? 'on' : 'off'}|1`
+
+This will publish `1` to topic `myswitch/on` to turn the switch on, and publish `1` to topic `myswitch/off` to turn it off
 
 ## Value Transformer
 
