@@ -67,7 +67,7 @@ then you would use the topic
 `zwave/4/security/set$.target.mode.value`
 
 ## Topic Transformer
-There are other situations where the topic needs to be adjusted or altered entirely before publishing.
+There are situations where the topic needs to be adjusted or altered entirely before publishing.
 
 For example, you may have a switch that expects different topics for "on" (`myswitch/on`) and "off" (`myswitch/off`)
 
@@ -85,7 +85,7 @@ This will publish `1` to topic `myswitch/on` to turn the switch on, and publish 
 
 ## Value Transformer
 
-There are other situations where the value needs to be adjusted or altered entirely.
+There are situations where the value needs to be adjusted or altered entirely.
 
 For example, you may have an Air Quality Sensor that measures Nitrogen Dioxide in ppm (parts per million) instead of µg/m³ (micrograms per cubic meter) which HomeKit expects. In this case, you need to multiply by the arbitrary number 1883 to get the correct result.
 
@@ -103,7 +103,7 @@ You can also do the same thing on the publish side to transfer it back to ppm. I
 
 ## Transformer Keywords
 
-There are two additional special keywords you may use within transformers.
+There are two additional special keywords you may use within topic and value transformers.
 
 ### `properties`
 
