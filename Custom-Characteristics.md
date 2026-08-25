@@ -21,7 +21,7 @@ Due to the complexity, this was intentionally left out of the plugin config UI, 
 ```
 | Field | Description |
 | ----- | ----------- |
-| uuid | A unique string (recommend using a (UUID generator)[https://www.uuidgenerator.net/]) |
+| uuid | A unique string (recommend using a [UUID generator](https://www.uuidgenerator.net/)) |
 | name | The display name for the characteristic |
 | getTopic | The topic which provides the numeric value |
 | units | The units which will be displayed at the end of the numeric value |
