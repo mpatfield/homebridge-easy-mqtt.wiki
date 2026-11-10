@@ -8,6 +8,7 @@ Table of Contents:
   * [Shelly Lightbulb](#shelly-lightbulb)
   * [Shelly Switch](#shelly-switch)
   * [Z-Wave Lightbulb](#z-wave-lightbulb)
+  * [Irrigation System](#irrigation-system)
 
 ## Notable Differences
 
@@ -398,6 +399,131 @@ In MQTTThing, making adjustments to incoming or outgoing messages is done via `a
     "topicGetBrightness": "zwave/dimmer/38/0/currentValue$.value",
     "topicSetBrightness": "zwave/dimmer/38/0/targetValue/set",
     "disableLogging": false
+}
+</pre>
+    </td>
+  </tr>
+</table>
+
+
+### Irrigation System
+
+<table>
+  <tr>
+    <th>MQTTThing</th>
+    <th>Easy MQTT</th>
+  </tr>
+  <tr>
+    <td>
+<pre>
+{
+    "accessory": "mqttthing",
+    "type": "irrigationSystem",
+    "name": "Sprinklers",
+    "url": "mqtt://mqtt.home:1883",
+    "username": "mqttuser",
+    "password": "***redacted***",
+    "topics": {
+        "getOnline": "irrigation/online"
+    },
+    "onlineValue": "on",
+    "offlineValue": "off",
+    "zones": [
+        {
+            "name": "Front Yard",
+            "topics": {
+                "getActive": "irrigation/1/state",
+                "setActive": "irrigation/1/setstate",
+                "getInUse": "irrigation/1/inuse",
+                "getRemainingDuration": "irrigation/1/duration"
+            }
+        },
+        {
+            "name": "Left Side",
+            "topics": {
+                "getActive": "irrigation/2/state",
+                "setActive": "irrigation/2/setstate",
+                "getInUse": "irrigation/2/inuse",
+                "getRemainingDuration": "irrigation/2/duration"
+            }
+        },
+        {
+            "name": "Right Side",
+            "topics": {
+                "getActive": "irrigation/3/state",
+                "setActive": "irrigation/3/setstate",
+                "getInUse": "irrigation/3/inuse",
+                "getRemainingDuration": "irrigation/3/duration"
+            }
+        },
+        {
+            "name": "Front Beds",
+            "topics": {
+                "getActive": "irrigation/4/state",
+                "setActive": "irrigation/4/setstate",
+                "getInUse": "irrigation/4/inuse",
+                "getRemainingDuration": "irrigation/4/duration"
+            }
+        }
+    ]
+}
+</pre>
+    </td>
+    <td>
+<pre>
+{
+    "info": {
+        "id": "d9480fe4-232a-470c-abf1-5fc9986eafc1",
+        "name": "Sprinklers",
+        "type": "IrrigationSystem",
+        "protocol": "HomeKit"
+    },
+    "mqtt": {
+        "broker": "mqtt://mqtt.home:1883",
+        "username": "mqttuser",
+        "password": "***redacted***"
+    },
+    "valves": [
+        {
+            "id": "bfcd1579-cb5a-4f33-9e29-9a55165a5401",
+            "name": "Front Yard",
+            "topicGetValveActive": "irrigation/1/state",
+            "topicSetValveActive": "irrigation/1/setstate",
+            "topicGetValveInUse": "irrigation/1/inuse",
+            "topicGetValveRemainingDuration": "irrigation/1/duration"
+        },
+        {
+            "id": "fa332d10-c976-4212-9f27-9dccf20558d0",
+            "name": "Left Side",
+            "topicGetValveActive": "irrigation/2/state",
+            "topicSetValveActive": "irrigation/2/setstate",
+            "topicGetValveInUse": "irrigation/2/inuse",
+            "topicGetValveRemainingDuration": "irrigation/2/duration"
+        },
+        {
+            "id": "dd20c76d-2c1f-425c-b2f1-eaf1999da3cf",
+            "name": "Right Side",
+            "topicGetValveActive": "irrigation/3/state",
+            "topicSetValveActive": "irrigation/3/setstate",
+            "topicGetValveInUse": "irrigation/3/inuse",
+            "topicGetValveRemainingDuration": "irrigation/3/duration"
+        },
+        {
+            "id": "94b91aa8-2c0b-4224-a4d3-bdabffa99668",
+            "name": "Front Beds",
+            "topicGetValveActive": "irrigation/4/state",
+            "topicSetValveActive": "irrigation/4/setstate",
+            "topicGetValveInUse": "irrigation/4/inuse",
+            "topicGetValveRemainingDuration": "irrigation/4/duration"
+        }
+    ],
+    "minimumDuration": 1,
+    "maximumDuration": 120,
+    "topicGetAvailable": "irrigation/online",
+    "valueAvailable": "on",
+    "valueActive": "true",
+    "valueInUse": "true",
+    "valueInactive": "false"
 }
 </pre>
     </td>
