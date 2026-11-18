@@ -9,6 +9,7 @@ Before getting started with Matter on Homebridge Easy MQTT, please be sure you h
 ### Supported Accessories
 
 Here is the list of accessory types that currently support Matter:
+- `ElectricalMeter`
 - `Lightbulb`
 - `Outlet`
 - `Switch`
