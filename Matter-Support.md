@@ -5,6 +5,7 @@ Before getting started with Matter on Homebridge Easy MQTT, please be sure you h
 - Matter requires Homebridge v2.0 and Homebridge Easy MQTT v2.0.0 or later
 - You must `Enable` Matter on the bridge that is running Homebridge Easy MQTT
 - ⚠️ If you change a Homebridge Easy MQTT accessory Protocol from `HomeKit` to `Matter` (or vice versa), you will have to set up any Scenes or Automations again for that accessory
+- ⚠️ Initialization of Matter accessories is inherently SLOW! Please be patient after restarting Homebridge as it can take quite a while (several minutes or more) before a stable connection is established.
 
 ### Supported Accessories
 
