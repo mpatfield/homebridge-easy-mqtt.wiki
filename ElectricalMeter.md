@@ -2,7 +2,9 @@
 
 In Apple Home, `ElectricalMeter` is not displayed like a typical accessory. You can find the values by clicking on "Energy". Easy MQTT supports Current, Power, and Voltage, but currently Apple only displays Power. The others are implemented in case Apple decideds to add support in the future.
 
-<img width="99" height="62" alt="Screenshot 2026-11-18 at 11 28 21 AM" src="https://github.com/user-attachments/assets/179d7148-e998-4aeb-9eeb-b49f0e692cf2" /><br/><img width="120" height="112" alt="Screenshot 2026-11-18 at 11 28 39 AM" src="https://github.com/user-attachments/assets/6fc271cb-6c13-4d28-b9ce-171150e74b2e" />
+<img align="top" width="200" src="https://github.com/user-attachments/assets/179d7148-e998-4aeb-9eeb-b49f0e692cf2" />
+<img align="top" width="200" src="https://github.com/user-attachments/assets/ab3d6914-df2f-4c1c-aa41-f81229c25b36" />
+<img align="top" width="523" src="https://github.com/user-attachments/assets/1b8b6475-4f53-4dd4-a747-7ee1621dd19d" />
 
 | Field | Required | Description |
 |-------|----------|-------------|
