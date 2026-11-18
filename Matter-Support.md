@@ -6,6 +6,7 @@ Before getting started with Matter on Homebridge Easy MQTT, please be sure you h
 - You must `Enable` Matter on the bridge that is running Homebridge Easy MQTT
 - ⚠️ If you change a Homebridge Easy MQTT accessory Protocol from `HomeKit` to `Matter` (or vice versa), you will have to set up any Scenes or Automations again for that accessory
 - ⚠️ Initialization of Matter accessories is inherently SLOW! Please be patient after restarting Homebridge as it can take quite a while (several minutes or more) before a stable connection is established.
+  - Look for a Homebridge log message like `[11/18/2026, 11:38:43 AM] [Matter/InteractionServer] Subscribe successful…`
 
 ### Supported Accessories
 
