@@ -76,7 +76,8 @@ Available *Topics & Values* can be found for each accessory by visiting the page
 * [TemperatureSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/TemperatureSensor)
 
 ### Misc
-* [ElectricalMeter](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/ElectricalMeter) (Matter Only)
+* [ElectricalMeter](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/ElectricalAccessories) (Matter Only)
+* [ElectricalSensor](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/ElectricalAccessories) (Matter Only)
 * [StatelessProgrammableSwitch](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/StatelessProgrammableSwitch)
 * [IrrigationSystem](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/IrrigationSystem)
 * [Valve](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Valve)
