@@ -1,6 +1,8 @@
-⚠️ `ElectricalMeter` is a Matter-only accessory. Please read the [Matter Support](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Matter-Support) wiki first.
+⚠️ `ElectricalMeter` and `ElectricalSensor` are Matter-only accessories. Please read the [Matter Support](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Matter-Support) wiki first.
 
-In Apple Home, `ElectricalMeter` is not displayed like a typical accessory. You can find the values by clicking on "Energy". Easy MQTT supports Current, Power, and Voltage, but currently Apple only displays Power. The others are implemented in case Apple decideds to add support in the future.
+In Apple Home, `ElectricalMeter` and `ElectricalSensor` are not displayed like a typical accessory. You can find the values by clicking on "Energy". Easy MQTT supports Current, Power, and Voltage, but Apple currently displays only Power. The others are implemented in case Apple adds support in the future.
+
+`ElectricalMeter` and `ElectricalSensor` behave very similarly, but they are displayed slightly differently. With `ElectricalMeter` it shows each of the meters, but the total displayed at the top level is the last received value. `ElectricalSensor` does not display the individual elements, but it sums the values.
 
 <br/>
 <img align="top" width="100" src="https://github.com/user-attachments/assets/179d7148-e998-4aeb-9eeb-b49f0e692cf2" />
@@ -14,4 +16,4 @@ In Apple Home, `ElectricalMeter` is not displayed like a typical accessory. You 
 | `topicGetPower` | No | Electrical power in Milliwatts |
 | `topicGetVoltage` | No | Electrical voltage in Millivolts |
 
-Since Power and Voltage are expecting `millis`, you may need to [Value Transformers](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation#value-transformer) to adjust the value you recieve via MQTT.
+Since Power and Voltage are expecting `millis`, you may need to use [Value Transformers](https://github.com/mpatfield/homebridge-easy-mqtt/wiki/Advanced-Topic-Notation#value-transformer) to adjust the value you receive via MQTT.
